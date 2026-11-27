@@ -52,5 +52,14 @@
     "descrizione": "Applicazione di scansione documenti per Neitron OS.",
     "url_anteprima": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/scan.jpg",
     "url_download": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/neitron_nscan_2.41126.apk"
+  },
+  {
+    "id": "neitron_unical",
+    "tipo": "app",
+    "titolo": "Neitron UniCal",
+    "autore": "Stella del Pianeta",
+    "descrizione": "Calcolatrice vocale e intelligente di Stella del Pianeta.",
+    "url_anteprima": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/unical.png",
+    "url_download": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/unicalapk.apk"
   }
 ]
