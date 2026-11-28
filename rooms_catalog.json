@@ -9,6 +9,15 @@
     "url_download": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/custom_room_f41800.neitronroom"
   },
   {
+    "id": "aod_cat",
+    "tipo": "stanza",
+    "titolo": "Cat's Aod",
+    "autore": "Stella del Pianeta",
+    "descrizione": "Un AOD dall'aspetto accogliente, pronto a valorizzare il tuo smartphone quando si spegne",
+    "url_anteprima": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/aodcat.jpeg",
+    "url_download": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/cat_aod.aodx"
+  },
+  {
     "id": "minecraft_core",
     "tipo": "stanza",
     "titolo": "Minecraft Core",
