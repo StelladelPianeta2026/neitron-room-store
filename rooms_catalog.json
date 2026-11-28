@@ -8,15 +8,7 @@
     "url_anteprima": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/themarziaroom.jpg",
     "url_download": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/custom_room_f41800.neitronroom"
   },
-  {
-    "id": "aod_cat",
-    "tipo": "stanza",
-    "titolo": "Cat's Aod",
-    "autore": "Stella del Pianeta",
-    "descrizione": "Un AOD dall'aspetto accogliente, pronto a valorizzare il tuo smartphone quando si spegne",
-    "url_anteprima": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/aodcat.jpeg",
-    "url_download": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/cat_aod.aodx"
-  },
+  
   {
     "id": "minecraft_core",
     "tipo": "stanza",
@@ -27,6 +19,15 @@
     "url_download": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/minecraft_core.neitronroom"
   },
   {
+    "id": "XMas core ",
+    "tipo": "stanza",
+    "titolo": "xMas Core",
+    "autore": "Flavio Mastronardi",
+    "descrizione": "Una stanza calma e funzionale, perfetta per il periodo natalizio.",
+    "url_anteprima": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/flavio_room_preview.jpeg",
+    "url_download": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/flavio_room.neitronroom"
+  },
+  {
     "id": "quiet_modern",
     "tipo": "stanza",
     "titolo": "Quiet Modern",
@@ -34,6 +35,15 @@
     "descrizione": "Una stanza adatta a tutti, con uno stile calmo e con tutte le app di cui si può avere bisogno.",
     "url_anteprima": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/1794240801870.jpg",
     "url_download": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/custom_room_2c9bfb.neitronroom"
+  },
+  {
+    "id": "aod_cat",
+    "tipo": "stanza",
+    "titolo": "Cat's Aod",
+    "autore": "Stella del Pianeta",
+    "descrizione": "Un AOD dall'aspetto accogliente, pronto a valorizzare il tuo smartphone quando si spegne",
+    "url_anteprima": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/aodcat.jpeg",
+    "url_download": "https://raw.githubusercontent.com/StelladelPianeta2026/neitron-room-store/main/cat_aod.aodx"
   },
   {
     "id": "neitron_music",
